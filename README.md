@@ -20,9 +20,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=26&duration=1&pause=999999&color=E5E7EB&vCenter=true&width=450&height=42&lines=Stack+%26+Ferramentas" alt="Stack & Ferramentas" />
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,spring,nodejs,mysql,linux,docker,npm,git&theme=dark&perline=8" height="52" alt="Stack" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,mysql,linux,docker,npm,git&theme=dark&perline=8" height="52" alt="Stack" />
 </p>
 
 ---
@@ -30,9 +28,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=26&duration=1&pause=999999&color=E5E7EB&vCenter=true&width=450&height=42&lines=Ferramentas+de+Desenvolvedor" alt="Ferramentas de Desenvolvedor" />
 
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=idea,webstorm,vscode,notion,github,kali&theme=dark&perline=6" height="52" alt="Ferramentas de Desenvolvedor" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=idea,webstorm,vscode,notion,github,kali&theme=dark&perline=6" height="52" alt="Ferramentas de Desenvolvedor" />
 </p>
 
 ---
@@ -40,7 +36,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=600&size=26&duration=1&pause=999999&color=E5E7EB&vCenter=true&width=450&height=42&lines=Linguagens+Mais+Usadas" alt="Linguagens Mais Usadas" />
 
 <p align="left">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&hide_border=true&hide_title=true&bg_color=0D1117&text_color=9CA3AF" alt="Linguagens Mais Usadas" />
+  <img height="175em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=SEU_USUARIO&theme=github_dark" alt="Linguagens Mais Usadas" />
 </p>
 
 </div>
