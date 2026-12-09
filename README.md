@@ -18,30 +18,5 @@
   <a href="mailto:rskthegoat07@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-rskthegoat07%40gmail.com-0B1528?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
   </a>
-  <a href="https://linkedin.com/in/SEU-PERFIL-AQUI">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0B1528?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
-  </a>
-</p>
-
----
-
-<!-- Título animado: Stack & Ferramentas -->
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=1200&pause=999999&color=7DD3FC&vCenter=true&width=460&height=36&lines=%2F%2F+Stack+%26+Ferramentas" alt="Stack & Ferramentas" />
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=java,spring,nodejs,mysql,linux,docker,npm,git&theme=dark&perline=8" height="52" alt="Java, Spring Boot, Node.js, MySQL, Linux, Docker, npm, Git" />
-</p>
-
----
-
-<!-- Título animado: Ferramentas de Desenvolvedor -->
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=1200&pause=999999&color=7DD3FC&vCenter=true&width=520&height=36&lines=%2F%2F+Ferramentas+de+Desenvolvedor" alt="Ferramentas de Desenvolvedor" />
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=idea,webstorm,vscode,notion,github,kali&theme=dark&perline=6" height="52" alt="IntelliJ IDEA, WebStorm, VS Code, Notion, GitHub, Kali Linux" />
-</p>
-
----
-
-<!-- Título animado: Linguagens Mais Usadas -->
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=1200&pause=999999&color=7DD3FC&vCenter=true&width=520&height=36&lines=%2F%2F+Linguagens+Mais+Usadas" alt="Linguagens Mais Usadas"
+  <a href="https
+  
