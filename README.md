@@ -79,24 +79,6 @@ Também me interesso por **infraestrutura** e uso **IA** como aliada na resoluç
   <img src="https://streak-stats.demolab.com/?user=fafazly&theme=tokyonight&hide_border=true&background=0f0c29&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" alt="Streak" />
 </div>
 
-### 📈 Gráfico de atividade
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fafazly&bg_color=0f0c29&color=a78bfa&line=7c3aed&point=ffffff&area=true&area_color=7c3aed&hide_border=true" alt="Gráfico de contribuições" />
-</div>
-
----
-
-## 🐍 Contribuições
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fafazly/fafazly/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fafazly/fafazly/output/github-snake.svg" />
-    <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/fafazly/fafazly/output/github-snake-dark.svg" />
-  </picture>
-</div>
-
 ---
 
 ## 📫 Vamos conversar?
